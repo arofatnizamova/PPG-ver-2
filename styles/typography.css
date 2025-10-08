@@ -1,0 +1,7 @@
+.text-2xl {
+    font-size: clamp(1.25rem, 0.8rem + 1.8vw, 2.6rem);
+}
+
+.text-xl {
+    font-size: clamp(1.25rem, 0.975rem + 1.375vw, 2.625rem);
+}
