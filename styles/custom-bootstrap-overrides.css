@@ -114,6 +114,19 @@
     border-color: var(--color-corp);
 }
 
+.text-bg-dark {
+    background-color: #001749 !important;
+}
+
+.offcanvas,
+.offcanvas-lg,
+.offcanvas-md,
+.offcanvas-sm,
+.offcanvas-xl,
+.offcanvas-xxl {
+    --bs-offcanvas-width: 500px;
+}
+
 @media(max-width: 990px) {
     .nav-pills .nav-link {
         margin-right: unset;

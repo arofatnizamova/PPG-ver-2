@@ -29,6 +29,10 @@ a {
     color: var(--color-gray-light);
 }
 
+.text-blue {
+    color: #00BFFF;
+}
+
 .bg-main {
     background: var(--color-bg);
 }
@@ -36,6 +40,11 @@ a {
 .bg-corp {
     background: var(--color-corp);
 }
+
+.fs-7 {
+    font-size: 0.9rem;
+}
+
 
 .two-lines {
     display: -webkit-box;
